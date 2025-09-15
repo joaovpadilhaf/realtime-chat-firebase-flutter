@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "549293912430",
+    "project_id": "chatrealtimejvpf",
+    "storage_bucket": "chatrealtimejvpf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:549293912430:android:d7e11abfdf63736550917f",
+        "android_client_info": {
+          "package_name": "com.example.chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbQHtkGXBFSCKnWHjsYKoAu1nTM0-_5os"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
